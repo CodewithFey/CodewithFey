@@ -35,7 +35,7 @@ Ankara Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Çoğu
     <td width="50%" valign="top">
       <a href="https://kankardesim.org.tr/#home"><img src="assets/cards/kankardesim.webp" alt="Kan Kardeşim"></a>
       <h3>Kan Kardeşim</h3>
-      Acil kan ihtiyacı olanlarla gönüllü bağışçıları buluşturan sosyal sorumluluk platformu. Yusuf Tarlak'la birlikte yürütüyoruz.
+      Acil kan ihtiyacı olanlarla gönüllü bağışçıları buluşturan sosyal sorumluluk platformu. Ekip arkadaşımla birlikte yürütüyoruz.
       <br><br><sub>Vite · Firebase · <a href="https://kankardesim.org.tr/#home">kankardesim.org.tr</a></sub>
     </td>
     <td width="50%" valign="top">
