@@ -14,14 +14,8 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <img src="assets/cards/focusline.webp" alt="Focus Line">
-      <h3>Focus Line</h3>
-      Ders çalışmayı tren yolculuğuna çeviren bir odak sayacı. Gerçek bir hat seçip biletini alıyorsun, yolculuk süresince çalışıyorsun ve tren haritada ilerliyor. Arkadaşlarınla aynı kompartımanda birlikte de çalışabiliyorsun.
-      <br><br><sub>Flutter · Hive · Supabase</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://kankardesim.org.tr/#home"><img src="assets/cards/kankardesim.webp" alt="Kan Kardeşim"></a>
+    <td colspan="2" valign="top">
+      <a href="https://kankardesim.org.tr/#home"><img src="assets/cards/kankardesim_genis.webp" alt="Kan Kardeşim"></a>
       <h3>Kan Kardeşim</h3>
       Acil kan ihtiyacı olanlarla gönüllü bağışçıları buluşturan sosyal sorumluluk platformu. Ekip arkadaşımla birlikte yürütüyoruz.
       <br><br><sub>Vite · Firebase · <a href="https://kankardesim.org.tr/#home">kankardesim.org.tr</a></sub>
@@ -29,23 +23,29 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/cards/denge.webp" alt="Denge">
-      <h3>Denge</h3>
-      Kişisel bütçe uygulaması. Kredi kartı ekstrelerini ve taksitleri hesaba katıp bu ay gerçekte ne kadar harcayabileceğini gösteriyor.
-      <br><br><sub>Flutter · Drift · şifreli SQLite</sub>
+      <img src="assets/cards/focusline.webp" alt="Focus Line">
+      <h3>Focus Line</h3>
+      Ders çalışmayı tren yolculuğuna çeviren bir odak sayacı. Hat seçip biletini alıyorsun, çalıştıkça tren haritada ilerliyor.
+      <br><br><sub>Flutter · Hive · Supabase</sub>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/cards/borsa.webp" alt="Borsa Takip">
-      <h3>Borsa Takip</h3>
-      BIST hisseleri için izleme listesi, fiyat alarmları ve portföy takibi. RSI, MACD gibi göstergeleri telefonda hesaplayıp hisseler için bir fırsat skoru çıkarıyor.
-      <br><br><sub>Flutter · Hive · WorkManager</sub>
+      <img src="assets/cards/denge.webp" alt="Denge">
+      <h3>Denge</h3>
+      Kredi kartı ekstrelerini ve taksitleri hesaba katan bir bütçe uygulaması. Bu ay gerçekte ne kadar harcayabileceğini gösteriyor.
+      <br><br><sub>Flutter · Drift · şifreli SQLite</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <img src="assets/cards/borsa.webp" alt="Borsa Takip">
+      <h3>Borsa Takip</h3>
+      BIST hisseleri için izleme listesi, fiyat alarmı ve portföy uygulaması. Teknik göstergelerden her hisse için bir fırsat skoru çıkarıyor.
+      <br><br><sub>Flutter · Hive · WorkManager</sub>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/CodewithFey/TheLastValley-OUA"><img src="assets/cards/thelastvalley.webp" alt="The Last Valley"></a>
       <h3>The Last Valley</h3>
-      Oyun ve Uygulama Akademisi'nde 5 kişilik ekiple bir ayda yaptığımız 3D, çok oyunculu bir RPG. Savaşçı, okçu ve büyücü sınıflarıyla birlikte vadinin lanetini kaldırmaya çalışıyorsunuz. Ekipte Scrum Master'dım.
+      Oyun ve Uygulama Akademisi'nde 5 kişilik ekiple bir ayda yaptığımız 3D, çok oyunculu bir RPG. Ekipte Scrum Master'dım.
       <br><br><sub>Unity · C# · <a href="https://github.com/CodewithFey/TheLastValley-OUA">GitHub</a> · <a href="https://www.youtube.com/watch?v=M78SxntTY2c">tanıtım videosu</a></sub>
     </td>
   </tr>
