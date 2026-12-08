@@ -19,39 +19,33 @@ Ankara Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Çoğu
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/CodewithFey/IOS-BLM4587-ad-msayarprojesi"><img src="assets/cards/adimsayar.webp" alt="Adım Sayar"></a>
-      <h3>Adım Sayar</h3>
-      BLM4587 iOS Programlama dersi için geliştirdiğim adım sayar uygulaması. Geliştirme aşamasında.
-      <br><br><sub><a href="https://github.com/CodewithFey/IOS-BLM4587-ad-msayarprojesi">GitHub</a></sub>
-    </td>
-    <td width="50%" valign="top">
       <img src="assets/cards/focusline.webp" alt="Focus Line">
       <h3>Focus Line</h3>
       Ders çalışmayı tren yolculuğuna çeviren bir odak sayacı. Gerçek bir hat seçip biletini alıyorsun, yolculuk süresince çalışıyorsun ve tren haritada ilerliyor. Arkadaşlarınla aynı kompartımanda birlikte de çalışabiliyorsun.
       <br><br><sub>Flutter · Hive · Supabase</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://kankardesim.org.tr/#home"><img src="assets/cards/kankardesim.webp" alt="Kan Kardeşim"></a>
       <h3>Kan Kardeşim</h3>
       Acil kan ihtiyacı olanlarla gönüllü bağışçıları buluşturan sosyal sorumluluk platformu. Ekip arkadaşımla birlikte yürütüyoruz.
       <br><br><sub>Vite · Firebase · <a href="https://kankardesim.org.tr/#home">kankardesim.org.tr</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <img src="assets/cards/denge.webp" alt="Denge">
       <h3>Denge</h3>
       Kişisel bütçe uygulaması. Kredi kartı ekstrelerini ve taksitleri hesaba katıp bu ay gerçekte ne kadar harcayabileceğini gösteriyor.
       <br><br><sub>Flutter · Drift · şifreli SQLite</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <img src="assets/cards/borsa.webp" alt="Borsa Takip">
       <h3>Borsa Takip</h3>
       BIST hisseleri için izleme listesi, fiyat alarmları ve portföy takibi. RSI, MACD gibi göstergeleri telefonda hesaplayıp hisseler için bir fırsat skoru çıkarıyor.
       <br><br><sub>Flutter · Hive · WorkManager</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/CodewithFey/TheLastValley-OUA"><img src="assets/cards/thelastvalley.webp" alt="The Last Valley"></a>
       <h3>The Last Valley</h3>
@@ -68,7 +62,6 @@ Ankara Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Çoğu
 - [PathMentor](https://github.com/CodewithFey/Bootcamp68-YZTA): YZTA Bootcamp'te CV'den kişisel öğrenme planı çıkaran uygulama
 - [Programlama Dilleri Kavramları notları](https://codewithfey.github.io/Programlama-dili-kavramlari-notlar-/): dersin çıkmış soruları ve konu anlatımları
 - [Uydu Bilgi Uygulaması](https://github.com/CodewithFey/UydularBilgiUygulamasi): Kodluyoruz Hi-Kod 2.0 bitirme projesi
-- [Süpermarket Yönetim Sistemi](https://github.com/CodewithFey/supermarket-yonetim-sistemi): Veritabanı Yönetim Sistemleri dersi için süpermarket zinciri veritabanı ve ER diyagramı
 
 <br>
 
